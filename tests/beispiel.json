@@ -1,0 +1,17 @@
+{
+ "app": "Filament-Bestand",
+ "v": 1,
+ "updated": 1797840000000,
+ "by": "Test",
+ "spools": {
+  "t-weiss": {"name": "Testmarke PLA+ Weiß", "mat": "PLA+", "col": "#f4f4f2", "colN": "Weiß", "loc": "A1", "net": 870, "full": 1000, "emptyW": 200, "low": 200, "weighedAt": 1797830000000, "empty": false, "created": 1797830000000},
+  "t-gruen": {"name": "Testmarke PLA Grün", "mat": "PLA", "col": "#00ae42", "colN": "Bambu-Grün", "loc": "A2", "net": 240, "full": 1000, "emptyW": 200, "low": 200, "weighedAt": 1797830000000, "empty": false, "created": 1797830000000},
+  "t-schwarz": {"name": "Testmarke PETG Schwarz", "mat": "PETG", "col": "#1a1a1a", "colN": "Schwarz", "loc": "A4", "net": 610, "full": 1000, "emptyW": 220, "low": 200, "weighedAt": 1797830000000, "empty": false, "created": 1797830000000},
+  "t-rot": {"name": "Testmarke PLA Matt Rot", "mat": "PLA Matt", "col": "#c62828", "colN": "Rot", "loc": "", "net": 120, "full": 1000, "emptyW": 200, "low": 200, "weighedAt": 1797830000000, "empty": false, "created": 1797830000000}
+ },
+ "prints": {
+  "t-platte-gross": {"name": "Testplatte groß", "project": "Test", "file": "Testplatte_gross.3mf", "seconds": 32183, "status": "plan", "order": 1, "created": 1797830000000, "filaments": [{"id": 1, "typ": "PLA", "color": "#00AE42", "grams": 306.46}]},
+  "t-platte-zwei": {"name": "Testplatte zweifarbig", "project": "Test", "file": "Testplatte_zwei.3mf", "seconds": 9407, "status": "plan", "order": 2, "created": 1797830000000, "filaments": [{"id": 1, "typ": "PLA", "color": "#FFFFFF", "grams": 91.49}, {"id": 2, "typ": "PETG", "color": "#000000", "grams": 12.3}]},
+  "t-platte-klein": {"name": "Testplatte klein", "project": "Test", "file": "Testplatte_klein.3mf", "seconds": 6589, "status": "plan", "order": 3, "created": 1797830000000, "filaments": [{"id": 1, "typ": "PLA", "color": "#00AE42", "grams": 53.56}]}
+ }
+}
