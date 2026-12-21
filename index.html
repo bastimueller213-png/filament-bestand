@@ -304,7 +304,7 @@ summary{cursor:pointer;min-height:32px;font-weight:600}
 
 <script>
 {
-const APP_VERSION="1.0.0";
+const APP_VERSION="1.0.1";
 const SLOTS=[["A1","A1"],["A2","A2"],["A3","A3"],["A4","A4"],["EXT","Ext"]];
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -692,7 +692,7 @@ $("fStop").onsubmit=async ev=>{
 
 /* ---------- Verbinden ---------- */
 function tokenUrl(dev){
-  const q=new URLSearchParams({name:("Filament-Bestand "+(dev||"")).trim().slice(0,40),description:`Filament-Bestand-App (${dev||"Gerät"}): liest und schreibt ${cfg.path} in ${$("cRepo").value.trim()||cfg.repo}`,target_name:$("cOwner").value.trim()||cfg.owner,expires_in:"366",contents:"write"});
+  const q=new URLSearchParams({name:("Filament-Bestand "+(dev||"")).trim().slice(0,40),description:`Filament-Bestand-App (${dev||"Gerät"}): liest und schreibt ${cfg.path} in ${$("cRepo").value.trim()||cfg.repo}`,target_name:$("cOwner").value.trim()||cfg.owner,expires_in:"365",contents:"write"});
   return "https://github.com/settings/personal-access-tokens/new?"+q;
 }
 function updTokLink(){$("tokLink").href=tokenUrl($("cDev").value.trim()||cfg.device);$("repoName").textContent=$("cRepo").value.trim()||cfg.repo}

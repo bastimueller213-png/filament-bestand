@@ -1,6 +1,6 @@
 // Offline-Cache für Filament-Bestand. Der Bestand selbst liegt im privaten Repo und im Speicher des Geräts, nicht hier.
 // Bei jeder neuen Version CACHE_VERSION hochzählen, sonst bekommen Handy und Laptop die Änderung nicht.
-const CACHE_VERSION = 'filament-v1.0.0';
+const CACHE_VERSION = 'filament-v1.0.1';
 const FILES = [
   './',
   './index.html',
